@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RestorePics</title>
+
+  <meta name="description"
+        content="RestorePics offers professional photo restoration and colorization services to preserve your family memories.">
+
+        <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+
+    <div class="logo">
+      <img src="images/icons8-photo-gallery-48.png"
+           alt="RestorePics logo">
+      <span>RestorePics</span>
+    </div>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <header>
+        <h1>Bring Your Memories Back to Life</h1>
+      </header>
+      <p>Professional photo restoration and colorization</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+
+      <article class="about-text">
+        <header>
+          <h2>About RestorePics</h2>
+        </header>
+
+        <p>
+          RestorePics specializes in repairing, restoring, and enhancing old or
+          damaged photographs using professional digital techniques.
+        </p>
+
+        <footer>
+          <a href="#contact" class="btn-primary">Get in Touch</a>
+        </footer>
+      </article>
+
+      <figure class="about-image">
+        <img src="images/pexels-athena-2592372.jpg"
+             alt="Restored vintage photograph example"
+             loading="lazy">
+      </figure>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+
+      <header>
+        <h2 class="section-title">Our Services</h2>
+      </header>
+
+      <div class="services-grid">
+
+        <article class="service-card">
+          <i class="fas fa-image" aria-hidden="true"></i>
+          <h3>Photo Repair</h3>
+          <p>Fix tears, scratches, and physical damage.</p>
+        </article>
+
+        <article class="service-card">
+          <i class="fas fa-palette" aria-hidden="true"></i>
+          <h3>Color Restoration</h3>
+          <p>Restore faded or black and white photos.</p>
+        </article>
+
+        <article class="service-card">
+          <i class="fas fa-cloud-upload-alt" aria-hidden="true"></i>
+          <h3>Digital Delivery</h3>
+          <p>Receive high-quality digital images.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container process-grid">
+
+      <figure>
+        <img src="images/pexels-alexandre-boucher-106567-2609537.jpg"
+             alt="Vintage camera representing preserved memories"
+             loading="lazy">
+      </figure>
+
+      <article class="process-text">
+        <header>
+          <h2>Preserving Family Legacy</h2>
+        </header>
+
+        <p>
+          Photographs are more than images — they are family history.
+          Our work focuses on preserving memories for generations to come.
+        </p>
+      </article>
+
+    </div>
+  </section>
+  <!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+
+    <article class="contact-info">
+      <header>
+        <h2>Contact Us</h2>
+      </header>
+
+      <p>
+        Have a photo you would like restored? Send us a message and we will
+        respond within 24 hours.
+      </p>
+
+      <ul>
+        <li><strong>Email:</strong> support@restorepics.com</li>
+        <li><strong>Turnaround:</strong> 1–3 business days</li>
+      </ul>
+    </article>
+
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+
+  </div>
+</section>
+<section class="cart" id="cart">
+  <div class="container">
+    <h2 class="section-title">Your Basket</h2>
+
+    <ul id="cart-items"></ul>
+
+    <p><strong>Total:</strong> $<span id="cart-total">0</span></p>
+
+    <form id="paypal-form"
+          action="https://www.paypal.com/cgi-bin/webscr"
+          method="post"
+          target="_blank">
+
+      <input type="hidden" name="cmd" value="_cart">
+      <input type="hidden" name="upload" value="1">
+      <input type="hidden" name="business" value="YOUR_PAYPAL_EMAIL">
+      <input type="hidden" name="currency_code" value="USD">
+
+      <button type="submit" class="btn-primary">
+        Checkout with PayPal
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+
+    <header>
+      <h2 class="section-title">Our Packages</h2>
+    </header>
+
+    <div class="products-grid">
+
+      <article class="product-card">
+        <header>
+          <h3>Basic Restore</h3>
+        </header>
+
+        <p class="price">€25</p>
+
+        <ul>
+          <li>Scratch & dust removal</li>
+          <li>Minor damage repair</li>
+          <li>Digital delivery</li>
+        </ul>
+
+        <footer>
+          <a href="#contact" class="btn-primary">Choose Plan</a>
+        </footer>
+      </article>
+
+      <article class="product-card">
+        <header>
+          <h3>Color Revival</h3>
+        </header>
+
+        <p class="price">€45</p>
+
+        <ul>
+          <li>Full photo restoration</li>
+          <li>Colorization</li>
+          <li>High-resolution output</li>
+        </ul>
+
+        <footer>
+          <a href="checkout.html" class="btn-primary">Choose Plan</a>
+        </footer>
+      </article>
+
+      <article class="product-card">
+        <header>
+          <h3>Premium Legacy</h3>
+        </header>
+
+        <p class="price">€75</p>
+
+        <ul>
+          <li>Advanced restoration</li>
+          <li>Color & contrast correction</li>
+          <li>Print-ready files</li>
+        </ul>
+
+        <footer>
+          <a href="checkout.html" class="btn-primary">Choose Plan</a>
+        </footer>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <p>© 2026 RestorePics. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

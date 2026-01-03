@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout – RestorePics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <h1>Checkout</h1>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="checkout">
+    <h2>Your Order</h2>
+
+    <p id="product-name"></p>
+    <p id="product-price"></p>
+
+    <!-- PAYPAL OPTION -->
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+      <input type="hidden" name="cmd" value="_xclick">
+     <input type="hidden" name="business" value="danpace1999@gmail.com">
+      <input type="hidden" name="item_name" id="paypal-item-name">
+      <input type="hidden" name="amount" id="paypal-amount">
+      <input type="hidden" name="currency_code" value="USD">
+      <input type="submit" value="Pay with PayPal" class="btn-primary">
+    </form>
+
+  </section>
+
+</main>
+
+<script>
+  // Read product info from URL
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get('name');
+  const price = params.get('price');
+
+  document.getElementById('product-name').textContent = "Package: " + name;
+  document.getElementById('product-price').textContent = "Price: $" + price;
+
+  document.getElementById('paypal-item-name').value = name;
+  document.getElementById('paypal-amount').value = price;
+</script>
+
+</body>
+</html>
